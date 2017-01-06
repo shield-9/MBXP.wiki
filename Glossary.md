@@ -22,6 +22,11 @@ The abbreviation of <em>[Internationalized Resource Identifier](https://en.wikip
 # MLID
 The abbreviation of <em>Minerva Local IDentificator</em>.
 
+The MLID is a UUID version 4 string.
+An MLID is assigned to a resource by each Minerva operator and only valid for that Minerva environment.
+
 # MSID
 The abbreviation of <em>Minerva Standard IDentificator</em>.
 
+The MSID is a UUID version 4 string.
+An MSID is assigned to a resource by Minerva development team and valid for all Minerva environments.
